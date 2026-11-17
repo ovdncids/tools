@@ -224,7 +224,7 @@ rem nssm 시작하면 윈도우 Service 또한 시작된다.
 rem regedit > HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services > "서비스 이름"이 추가 된다.
 ```
 
-## 출력 결과를 Log 파일에 넣고 완료 후 출력
+## 출력 결과를 Log 파일에 넣고 완료 후 Log 파일 출력
 ```cmd
 @rem > 하나는 파일 처음부터 다시 쓰기, >> 2개는 파일 이어서 쓰기
 call npm install > npm_install.log 2>&1 & type npm_install.log
