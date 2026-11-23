@@ -66,15 +66,22 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\SystemCertificates\AuthRoot
 ```
 * https://wuimer.tistory.com/entry/%ED%81%AC%EB%A1%AC-%EC%9D%B8%EC%A6%9D%EC%84%9C-%EC%98%A4%EB%A5%98-%EC%97%B0%EA%B2%B0%EC%9D%B4-%EB%B9%84%EA%B3%B5%EA%B0%9C%EB%A1%9C-%EC%84%A4%EC%A0%95%EB%90%98%EC%96%B4-%EC%9E%88%EC%A7%80-%EC%95%8A%EC%8A%B5%EB%8B%88%EB%8B%A4-%ED%95%B4%EA%B2%B0%EB%B2%95
 
-<!--
-## 최고의 성능
+### 사내 인증서 설치
 ```cmd
-powercfg -duplicatescheme e9a42b02-d5df-448d-aa00-03f14749eb61
+1. root-ca.pem 파일을 root-ca.crt 변경 후 더블 클릭 후 인증서 설치
+2. 현재 사용자
+3. 모든 인증서를 다음 저장소에 저장 > 찾아보기 > 신뢰할 수 있는 루트 인증 기관
+4. 마침
 ```
 
 ## 백그라운드 앱 끄기
 ```
 개인 정보 설정 -> 백그라운드 앱
+```
+<!--
+## 최고의 성능
+```cmd
+powercfg -duplicatescheme e9a42b02-d5df-448d-aa00-03f14749eb61
 ```
 -->
 
