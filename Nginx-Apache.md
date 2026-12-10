@@ -28,6 +28,10 @@ server {
 +     root C:/Projects/react-study/build;
 ```
 
+### vite:preloadError
+* Vite 빌드 후에 `Header-a1b2c3.js` 이런 해시값이 변할때 `vite:preloadError` 이벤트를 활용해서 새로 고침
+* server.conf > no-cache 설정은 추후에
+
 # Apache
 
 ## Windows
