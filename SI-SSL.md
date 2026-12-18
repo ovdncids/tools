@@ -1,10 +1,15 @@
 # SI (System Integration: 시스템 구축)
 
+## N : N 매핑
+* 한 컬럼에 여러키를 쉼표(,)로 구분
+* 권장: 해당 키만 자식 테이블로 이동. 표현은 쉼표(,)로 구분
+
 ## DBSAFER
 * `DBSAFER 계정`은 `DB 서버 Port`에 접속 가능한 권한을 준다.
 * ❕ `DBSAFER 계정`과 DB 접속 `user / password`는 전혀 상관 없다.
 * 개발 서버를 `원격 데스크톱`으로 접근 하는 기능도 `DBSAFER`에 존재 한다.
 
+# SSL
 ## curl
 ```sh
 # SSL 인증서 없이 접속 하기 1
