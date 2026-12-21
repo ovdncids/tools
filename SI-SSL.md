@@ -25,3 +25,29 @@ curl -fsSL https://....sh | sh
 
 ## 링크들
 * [yarn install SSL 오류 나올때](https://github.com/ovdncids/tools/blob/master/NexusYarn.md#yarn-install-ssl-%EC%98%A4%EB%A5%98-%EB%82%98%EC%98%AC%EB%95%8C)
+
+# PowerPoint
+## VBA 매크로
+* Alt + F11 > 삽입 > 모듈
+```vba
+Sub ReplaceVariables()
+    Dim companyName As String
+    Dim projectName As String
+    companyName = "ABC 주식회사"
+    projectName = "2027 사업계획"
+
+    Dim sld As Slide, shp As Shape
+    For Each sld In ActivePresentation.Slides
+        For Each shp In sld.Shapes
+            If shp.HasTextFrame Then
+                With shp.TextFrame.TextRange
+                    .Replace "{{회사명}}", companyName
+                    .Replace "{{프로젝트}}", projectName
+                End With
+            End If
+        Next
+    Next
+End Sub
+```
+* 텍스트 상자에 `{{회사명}}`, `{{프로젝트}}` 넣고 생성된 ReplaceVariables 모듈을 실행 시키면 변경됨
+* `.pptm` 파일로 저장해야 매크로 사용 가능하므로 실행 후 `.pptx` 파일을 만드는 용도로 사용
