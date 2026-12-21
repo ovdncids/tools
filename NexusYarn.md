@@ -85,6 +85,10 @@ always-auth=true
 ```yarnrc
 strict-ssl false
 ```
+<!--
+* 사용 하는 곳
+SI-SSL.md
+-->
 
 ## .npmrc
 ```.npmrc
