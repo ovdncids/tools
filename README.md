@@ -20,4 +20,4 @@
 
 * [Nexus, Yarn](NexusYarn.md)
 
-* [SI-SSL.md](SI-SSL.md.md)
+* [SI-SSL.md](SI-SSL.md)
