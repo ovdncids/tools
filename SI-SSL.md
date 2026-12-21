@@ -22,3 +22,6 @@ curl --ssl-no-revoke -fsSL https://....sh | sh
 echo "ssl-revoke-best-effort" >> ~/.curlrc
 curl -fsSL https://....sh | sh
 ```
+
+## 링크들
+* [yarn install SSL 오류 나올때](https://github.com/ovdncids/tools/blob/master/NexusYarn.md#yarn-install-ssl-%EC%98%A4%EB%A5%98-%EB%82%98%EC%98%AC%EB%95%8C)
